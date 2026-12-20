@@ -1863,6 +1863,10 @@ data:extend({
       {
         type = "unlock-recipe",
         recipe = "nullius-capacitor"
+      },
+      {
+        type = "unlock-circuit-network",
+        modifier = true
       }
     },
     unit = {
@@ -2301,11 +2305,7 @@ data:extend({
       {
         type = "unlock-recipe",
         recipe = "nullius-antenna"
-      },
-      {
-        type = "unlock-circuit-network",
-        modifier = true
-      },
+      }
     },
     unit = {
       count = 12,
